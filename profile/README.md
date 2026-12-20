@@ -1,27 +1,11 @@
-# PixelOS for the Xiaomi Mi A2 (jasmine_sprout)
+# PixelOS for Xiaomi Mi A2 (jasmine_sprout)
 
-Unofficial PixelOS 17.2 (Android 17 QPR2) for the Xiaomi Mi A2. Not affiliated with PixelOS.
+Unofficial PixelOS 17 QPR2 builds for the Mi A2 (SDM660), built and tested on real hardware.
 
-**Status:** in testing. Downloads will appear here once a release build is tested.
+**Status:** Android 17.2, user build, SELinux enforcing, signed with our own release keys. Camera, fingerprint, Wi-Fi, Bluetooth, audio, GPS, IR and sensors work. Calls and mobile data are not yet tested.
 
-## Build
+**Build it yourself:** see [local_manifests](https://github.com/jasmine-pixelos/local_manifests). Every other repo here is a fork of its source, with our changes on `seventeen-qpr2`.
 
-Start from a PixelOS `seventeen-qpr2` checkout and add our local manifest:
-see [local_manifests](https://github.com/jasmine-pixelos/local_manifests).
+**Downloads:** coming with the first release.
 
-## Repositories
-
-All on branch `seventeen-qpr2`; each is a fork that keeps its upstream history and authors.
-
-- **Device:** android_device_xiaomi_jasmine_sprout, android_device_xiaomi_wayne-common, android_device_xiaomi_sdm660-common
-- **Vendor:** proprietary_vendor_xiaomi_jasmine_sprout, proprietary_vendor_xiaomi_wayne-common, proprietary_vendor_xiaomi_sdm660-common
-- **Kernel:** android_kernel_xiaomi_sdm660 (4.19)
-- **Hardware:** android_hardware_qcom-caf_sdm660_camera, android_hardware_xiaomi, android_vendor_qcom_opensource_vibrator
-- **PixelOS forks:** android_frameworks_base, android_frameworks_native, android_frameworks_av, android_packages_apps_Settings, android_packages_modules_Bluetooth, android_packages_modules_Connectivity
-
-## Credits
-
-Built on the work of [LineageOS](https://github.com/LineageOS), [PixelOS](https://github.com/PixelOS-AOSP),
-[lineageos-sdm660](https://github.com/lineageos-sdm660), [LineageOS-wayne](https://github.com/LineageOS-wayne)
-and [Immanuel Raj](https://github.com/iamimmanuelraj) (kernel and camera). Full list in
-[local_manifests](https://github.com/jasmine-pixelos/local_manifests#credits).
+**Credits:** PixelOS, LineageOS, lineageos-sdm660, LineageOS-wayne, Immanuel Raj, AOSP. Full list in local_manifests.
