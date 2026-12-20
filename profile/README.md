@@ -6,7 +6,7 @@ Unofficial PixelOS 17 QPR2 builds for the Mi A2 (SDM660), built and tested on re
 
 **Build it yourself:** see [local_manifests](https://github.com/jasmine-pixelos/local_manifests). Every other repo here is a fork of its source, with the device changes on `seventeen-qpr2`.
 
-**First install:** needs a one-time repartition that erases all data, see [repartition](https://github.com/jasmine-pixelos/local_manifests/tree/seventeen-qpr2/repartition). No warranty, flash at your own risk.
+**First install:** may need a one-time repartition that erases all data, see [repartition](https://github.com/jasmine-pixelos/local_manifests/tree/seventeen-qpr2/repartition). No warranty, flash at your own risk.
 
 **Downloads:** coming with the first release.
 
