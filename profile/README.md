@@ -8,6 +8,6 @@ Unofficial PixelOS 17 QPR2 builds for the Mi A2 (SDM660), built and tested on re
 
 **First install:** may need a one-time repartition that erases all data, see [repartition](https://github.com/jasmine-pixelos/local_manifests/tree/seventeen-qpr2/repartition). No warranty, flash at your own risk.
 
-**Downloads:** coming with the first release.
+**Downloads:** [latest release](https://github.com/jasmine-pixelos/releases/releases) (pre-release: calls and mobile data not tested yet).
 
 **Credits:** PixelOS, LineageOS, lineageos-sdm660, LineageOS-wayne, Immanuel Raj, AOSP. Full list in local_manifests.
